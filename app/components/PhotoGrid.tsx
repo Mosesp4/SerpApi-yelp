@@ -1,4 +1,4 @@
-import type { Photo } from "./types/business";
+import type { Photo } from "@/types/business";
 
 const SOURCE_COLORS: Record<string, string> = {
   google: "#4285F4",
