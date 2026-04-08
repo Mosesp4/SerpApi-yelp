@@ -8,7 +8,7 @@ BizScout aggregates data from **Google Local**, **Yelp**, and **Google Maps** si
 
 ## Live Demo
 
-🔗 **[bizscout.vercel.app](https://bizscout.vercel.app)**
+🔗 **https://serpapi-yelp.vercel.app/**
 
 ---
 
